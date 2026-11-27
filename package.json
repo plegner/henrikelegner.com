@@ -1,24 +1,24 @@
 {
   "name": "henrike-legner",
-  "version": "2.0.0",
+  "version": "3.0.0",
+  "private": true,
   "author": "Philipp Legner",
-  "source": "src/index.pug",
-  "browserslist": "> 0.5%, last 2 versions, not dead",
-  "targets": {
-    "default": {
-      "distDir": "./dist"
-    }
-  },
   "scripts": {
-    "start": "parcel src/*.pug -p 5001 --open chrome",
-    "build": "rm -rf dist && parcel build src/*.pug --no-source-maps && rm dist/_layout.html && cp src/CNAME dist && touch dist/.nojekyll",
-    "deploy": "npm run build && push-dir --dir=dist --branch=gh-pages --cleanup --verbose"
+    "dev": "next dev -p 5001",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@parcel/transformer-pug": "^2.8.2",
-    "@parcel/transformer-sass": "^2.8.2",
-    "jstransformer-markdown-it": "^3.0.0",
-    "parcel": "^2.8.2",
-    "push-dir": "^0.4.1"
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.1",
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2"
   }
 }

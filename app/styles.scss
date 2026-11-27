@@ -1,3 +1,5 @@
+@use "sass:color";
+
 $bg: #d7b99f;
 $fg: #6a4828;
 
@@ -98,7 +100,7 @@ header {
   color: $fg;
 
   .image {
-    background: url(./images/hero1.jpg) no-repeat;
+    background: url(/images/hero1.jpg) no-repeat;
     background-size: contain;
     position: absolute;
     width: 100%;
@@ -198,7 +200,7 @@ main {
   h1 { font-size: 2.5rem; text-align: center; margin: 0 0 1em 0; color: $fg; }
   h2 { font-size: 1.5rem; border-bottom: 2px solid rgba($fg, 50%); padding-bottom: 0.3em; margin: 1.6em 0 0.8em; }
 
-  p { margin: 0 0 .8em 0; color: mix($bg, black, 30%); }
+  p { margin: 0 0 .8em 0; color: color.mix($bg, black, 30%); }
   p strong { color: black; }
   p.caption { font-size: 14px; font-style: italic; margin-top: 1em; }
 
@@ -312,7 +314,7 @@ form {
   input, textarea {
     font-family: inherit;
     display: block;
-    border: 2px solid mix($fg, $bg);
+    border: 2px solid color.mix($fg, $bg);
     border-radius: 5px;
     padding: 6px 12px;
     font-size: 16px;
@@ -334,6 +336,6 @@ form {
     font-size: 16px;
     cursor: pointer;
     font-weight: bold;
-    &:hover, &:focus { background: darken($fg, 20%); }
+    &:hover, &:focus { background: color.adjust($fg, $lightness: -20%); }
   }
 }

@@ -1,9 +1,17 @@
-.npm
-.parcel-cache
+.DS_Store
 .idea
+.vercel
 
-dist
 node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Leftovers from the old Parcel build
+.parcel-cache
+dist
+
 design
 
 npm-debug.log*
