@@ -1,0 +1,647 @@
+# Calendar events, shown on /calendar and /en/calendar.
+#
+# Each top-level key is one tab: "upcoming", a year, or "older".
+# Events are listed newest first. Fields:
+#
+#   title:    Event title
+#   date:     Date, time and venue (a list for several dates)
+#   image:    Thumbnail in public/images/
+#   details:  List of paragraphs (optional)
+#   link:     URL for the "Mehr Informationen" / "More information" link (optional)
+#   tickets:  URL for a "Tickets" link (optional)
+#
+# Text can use *italics*, [links](https://example.com) and line breaks (with "|" blocks).
+# Events that are commented out with "#" are hidden.
+
+upcoming:
+  - title: Liederabend München
+    date: 22. November 2026, Bayerische Akademie der Schönen Künste, München
+    image: badsk.jpg
+    details:
+      - Lieder von Brahms und Dvořák, kuratiert von KS Brigitte Fassbaender
+      - Henrike Legner (Sopran), Karima El Demerdasch (Mezzo Sopran), Gerold Huber (Klavier)
+    link: https://www.badsk.de/veranstaltungen
+
+  - title: Festival Lied in Würzburg
+    date: 17. Februar 2027
+    image: wurzburg.jpg
+    link: https://www.festival-lied-wuerzburg.de
+
+2026:
+  - title: Liederabend – Tutzinger Brahmstage
+    date: 18. Oktober 2026, 18:00, Evangelische Akademie Tutzing, 82327 Tutzing
+    image: tutzing.jpg
+    details:
+      - „tutto Brahms“ Volks- und Kunstlieder und Duette
+      - Henrike Legner (Sopran), Gerrit Illenberger (Bariton), Gerold Huber (Klavier)
+    link: https://www.tutzinger-brahmstage.de/programm/#tag4
+    tickets: https://events.fairetickets.de/w7h8j/w/wyD3dvld5pvqR5Jz/4981640/
+
+  - title: Mondbär, Kinderoper von Richard Whilds
+    date: 1. Oktober 2026, 10:30, Bad Wörishofen
+    image: mond.jpg
+    details:
+      - "Mit der Bayerischen Staatsoper, Rolle: Hase"
+
+  - title: Giulio Cesare, Georg Friedrich Händel
+    date: 16. August 2026, 16:00, Großer Saal Bürgerhaus, Kiedrich/Rheingau
+    image: mainz.jpg
+    details:
+      - Internationale junge SängerInnen der Barock Vokal Akademie
+      - "Dirigent: Paul Goodwin, Neumeyer Consort"
+    link: https://barockvokalakademie.de/akademie/#akademie-2022
+
+  - title: Giulio Cesare Gesprächskonzert, Georg Friedrich Händel
+    date: 15. August 2026, 17:00, Roter Saal, Hochschule für Musik Mainz
+    image: mainz.jpg
+    details:
+      - Internationale junge SängerInnen der Barock Vokal Akademie
+      - "Dirigent: Paul Goodwin, Neumeyer Consort"
+
+  - title: In Arcadia Kantaten
+    date: 9. August 2026, 17:00, Roter Saal, Hochschule für Musik Mainz
+    image: mainz.jpg
+    details:
+      - Duette, Ensembles von Giovanni Legrenzi (1626-1690) et al.
+      - Internationale junge SängerInnen der Barock Vokal Akademie
+      - "Leitung: Alessandro de Marchi, Ensemble Suttonia"
+
+  - title: Laudate
+    date: 1. August 2025, 20:00, St. Bonifaz, Mainz
+    image: mainz.jpg
+    details:
+      - Geistliche Musik von Johann Georg Zechner (1716-1778) und Gregor Joseph Werner (1693-1766)
+      - Internationale junge SängerInnen der Barock Vokal Akademie
+      - "Dirigent: György Vashegyi, Ensemble Suttonia"
+
+  - title: Tra I Cento Colori Di Una Parola
+    date: 6. April 2026, 18:00, Montecastelli Pisano, 56041, Pisa, Italien
+    image: montecastelli.jpg
+    details:
+      - Liederabend mit Henrike Legner, Viktoria Matt und Utako Endo
+
+  - title: "Landshuter Hofmusiktage für Alte Musik: L’Orfeo (Monteverdi)"
+    date:
+      - 17. Juli 2026, Großer Konzertsaal HMTM
+      - 19. Juli 2026, 18 Uhr, Prunksaal, Landshut Rathaus
+    image: landshut.jpg
+    details:
+      - "La Musica: Henrike Legner"
+      - "Orfeo: Christian Gerhaher"
+      - "Musikalische Leitung: Kristin von der Goltz"
+    link: https://okticket.de/tickets-l-orfeo-oper-von-claudio-monteverdi-landshut-rathaus-prunksaal-2026-07-19-e55744
+
+  - title: Preiskonzert des Wettbewerbs »music matters«
+    date: 9. Juli 2026, 19:00 Uhr, Großer Konzertsaal HMTM
+    image: hmt.jpg
+    link: https://hmtm.de/veranstaltungen/preiskonzert-des-wettbewerbs-music-matters-2/
+
+  - title: Ein Garten Eden inmitten der Hölle – Music Matters Wettbewerb
+    date: 23. April 2026, 09:00, Großer Konzertsaal HMTM
+    image: hmt.jpg
+    details:
+      - Ein Programm inspiriert von der Pianistin und Holocaust Überlebenden Alice Herz-Sommer.
+    link: https://hmtm.de/veranstaltungen/musikwettbewerb-music-matters/
+
+2025:
+  - title: Matthäuspassion
+    date: 16. November 2025, 19:00, Isarphilarmonie, München
+    image: gasteig1.jpg
+    link: https://www.muenchenticket.de/event/johann-sebastian-bach-matthaeus-passion-32528/
+
+  - title: Brahms Requiem, Sopran Solo
+    date: 8. November 2025, 19:00, Auferstehungskirche, Traunstein
+    image: traunstein.jpg
+
+  - title: Mozart Requiem, Sopran Solo
+    date:
+      - 1.November 2025, 19:00 • 2.November 2025, 16:00 und 19:00
+      - Bergson Kunstkraftwerk
+    image: bergson.jpg
+    details:
+      - Mit Bergson Phil’ und Bergson Voices
+    link: https://bergson.com/event/mozart-requiem
+
+  - title: CD Release Konzert – Von der Liebe Zaubermacht
+    date: 21. Oktober 2025, 19:30, Allerheiligen Hofkirche München
+    image: cd.jpg
+    details:
+      - |-
+        Henrike Legner, Sopran • Gerold Huber, Klavier
+        [Tickets](https://www.muenchenticket.de/event/liederabend-von-der-liebe-zaubermacht-lieder-von-mendelsohn-britten-previn-und-poulenc-34512/?srsltid=AfmBOoqCAPhl3ENhYVhU0hZLhXBJD_IpGyPWQ5X7csRCwhaFE6hobRJd)
+
+  - title: Lied Festival Christian Gerhaher, Schloss Elmau
+    date: 7. Oktober 2025, 11:00, Schloss Elmau
+    image: elmau.jpg
+    details:
+      - "Lied matinee with young singers: Henrike Legner (soprano), Jakob Ewert (baritone), James Cheung (piano)."
+    link: https://reservations.schloss-elmau.de/ShowCalendarEvents.aspx
+
+  - title: |-
+      3. Konzert in der Reihe “Neue Töne”
+      und 6. Abonnementkonzert
+    date: 29. Juni 2025, 19:30, Kulturforum Oberalteich
+    image: oberalteich.jpg
+    details:
+      - Lieder und Instrumentalmusik der amerikanischen Moderne
+      - |-
+        Henrike Legner, Sopran
+        Svetosar Anatchkov, Violine
+        Fritz Menzl , Viola
+        Manfred Pferinger, Violoncello
+        Utako Endo, Klavier
+        Gerold Huber, Moderation und Klavier
+
+  - title: Himmelfahrt! Chorkonzert
+    date: 30. Mai 2025, 19:30, St. Anna im Lehel, München
+    image: hmt.jpg
+    details:
+      - Studierende der Gesangsklassen mit dem Hochschulchor und Kirchenmusik-Chor des Instituts für Historische Aufführungspraxis
+    link: https://hmtm.de/veranstaltungen/himmelfahrt/
+
+  - title: Konzert des Philharmonischen Orchesters Isartal
+    date: 5. April 2025, 19:30, Loisachhalle, 82515 Wolfratshausen
+    image: isartal.jpg
+    details:
+      - Mit Sopranistinnen Henrike Legner und Viktoria Matt, Dirigent Henri Bonamy
+
+  - title: Liederabend mit Werken von Purcell, Schubert und Mendelssohn
+    date:
+      - 1. April 2025, Bob Boa’s House, London
+      - 3. April 2025, LSE, London
+    image: henrike.jpg
+    details:
+      - Mit Pianist James Cheung
+
+  - title: Neujahrskonzert des HSO München
+    date: |-
+      17. und 19. Januar 2025, 19:00 Uhr
+      Großer Konzertsaal, Hochschule für Musik und Theater, München
+    image: hmt.jpg
+    details:
+      - |-
+        Gretel in Hänsel und Gretel (Engelbert Humperdinck)
+        Dirigent Marcus Bosch mit dem HSO München
+    link: https://hmtm.de/veranstaltungen/neujahrskonzert-des-hso-muenchen-i/
+
+2024:
+  - title: Weihnachtsoratorium (Camille Saint-Saëns)
+    date: 15. Dezember 2024, 17:00, St. Bartholomäus, Deisenhofen
+    image: deisenhofen.jpg
+    details:
+      - Sopran Solo, mit dem Kammerchor und Kammerorchester Oberhaching
+
+  - title: Liederabend mit Werken von Mozart, Bolcom und Poulenc
+    date: 11. Dezember 2024, 19:00, Galerie Sundheimer, Odeonsplatz, München
+    image: henrike.jpg
+    details:
+      - Mit Mezzosopranistin Catalina Geyer und Pianistin Utako Endo
+
+  - title: Nelsonmesse (Joseph Haydn) und Magnificat (John Rutter)
+    date: |-
+      16. November 2024, 19:00 Uhr, St. Michael, Ottobrunn
+      17. November 2024, 17:00 Uhr, St. Pius, Pöcking
+    image: henrike.jpg
+    details:
+      - Sopran Solo, mit ars musica Chor Ottobrunn, Chorgemeinschaft Pöcking, Kammerorchester Stringendo
+
+  - title: CD Aufnahme mit Liedern von Mendelssohn
+    date: 28. und 29. Oktober 2024
+    image: dingolfing.jpg
+    details:
+      - Mit Pianist Gerold Huber
+
+  - title: Bunter Konzertabend, Il Poggio Montecastelli
+    date: 22. September 2024, 19:00
+    image: montecastelli.jpg
+
+  - title: |-
+      Abschlusskonzert Master Musiktheater/Operngesang:
+      (Not) Getting Married Today
+    date: 12. Juli 2024, 19:00 Uhr, Gartensaal, Prinzregententheater, München
+    image: henrike.jpg
+    details:
+      - Mit Pianist Nathan Harris.
+    link: /projects#abschluss
+
+  - title: "Odeon Konzert: Classic meets Jazz"
+    date: 30. Juni 2024, 11:00 Uhr, Allerheiligen-Hofkirche München
+    image: hmt.jpg
+    details:
+      - Lieder von Paul Ben-Haim und Felix Mendelssohn mit dem Pianisten Gerold Huber.
+    link: https://hmtm.de/veranstaltungen/odeon-konzert-classic-meets-jazz/
+
+  - title: XPLORE Finale
+    date: 17. Mai 2024, 19:00, Reaktorhalle München
+    image: xplore.jpg
+    details:
+      - Wettbewerb für neue Konzertformate. Das Konzertkonzept „MetrOstinato“ wurde als einer von drei Preisträgern für das Finale ausgewählt.
+    link: /projects#metrostinato
+
+  - title: Liedforum
+    date: 28. April 2024, Großer Saal Arcisstrasse HMTM
+    image: henrike.jpg
+    details:
+      - Komposition von Gerold Huber
+
+  - title: Barocktage, Institutes historische Aufführungspraxis, HMTM
+    date: 26. April 2024, 19:00, Großer Saal Arcisstrasse HMTM
+    image: hmt.jpg
+    details:
+      - Kantate von Agostino Steffani
+
+  - title: Liederabend mit Gerold Huber
+    date: 22. März 2024, Dingolfing
+    image: dingolfing.jpg
+    details:
+      - Mit Werken von Schubert, Mendelssohn und Strauss
+
+2023:
+  - title: Liederabend des Förderkreises Richard-Strauss-Festspiele
+    date: |-
+      Freitag, 10. November 2023, 19:00 Uhr
+      Richard-Strauss-Institut, Konzertsaal, Garmisch-Partenkirchen
+    image: strauss.jpg
+    details:
+      - Gerold Huber (Klavier), Henrike Legner (Sopran), Jonas Müller (Bariton)
+      - Gilm-Lieder op. 10 (R. Strauss) und Werke von Zeitgenossen von R. Strauss
+    link: https://www.richard-strauss-institut.de/de/veranstaltungen/detail/1014
+
+  - title: "Achill unter den Mädchen: NEREA (Wolfgang Andreas Schultz)"
+    date: |-
+      17/3 (7.30pm), 18/3 (6pm), 21/3 (7.30pm), 23/3 (11am), 25/3 (7.30pm)
+      Prinzregententheater, München
+    image: prinzregent.jpg
+    details:
+      - Mit dem Münchner Rundfunkorchester
+      - "Dirigent und Musikalische Leitung: Olivier Tardy"
+      - "Regie und Inszenierung: Franziska Severin"
+      - "Bühne und Kostüm: Jürgen Franz Körner"
+
+  - title: ArienZeigen
+    date: |-
+      4 February 2023, 3pm
+      Gartensaal Prinzregententheater
+    image: theaterakademie.jpg
+
+  - title: GesangsART
+    date: |-
+      23–26 January 2023, 7pm
+      Großer Konzertsaal, Hochschule für Musik und Theater, München
+    image: hmt.jpg
+
+2022:
+  - title: Exsultate Jubilate (Mozart)
+    date: 11 December 2022, Moers
+    image: nkm.jpg
+    details:
+      - Mit dem Niederrheinischen Kammerorchester
+
+  - title: Konzert der Gesangsklasse von Christiane Iven
+    date: |-
+      1 December 2022, 6pm
+      Kleiner Konzertsaal, Hochschule für Musik und Theater, München
+    image: hmt.jpg
+    details:
+      - Viktoria Matt (Sopran), Verena Kronbichler (Mezzosopran), Maria van Hoof (Sopran), Laura Hemingway (Sopran), Henrike Legner (Sopran), Elmar Hauser (Countertenor), Heidi Baumgartner (Sopran), Laura Mayer (Mezzosopran), Julia Duscher (Sopran), Katja Maderer (Sopran), Elisabeth Freyhoff (Sopran)
+
+  - title: "Il Giasone: SOLE/ALINDE (Francesco Cavalli)"
+    date: 24 – 30 October 2022, Reaktorhalle, München
+    image: giasone.jpg
+    details:
+      - "Regie: Manuel Schmitt"
+
+  - title: "Serata di Canto: Ophélie Mad Scene (Thomas)"
+    date: 11 September 2022, Il poggio Montecastelli, Italy
+    image: montecastelli.jpg
+    details:
+      - "Leitung: Christiane Iven"
+
+  - title: "Die Gänsemagd: KAMMERJUNGFRAU (Iris ter Schiphorst)"
+    date: 16 - 21 July 2022, Theaterakademie August Everding, München
+    image: gansemagd.jpg
+    details:
+      - "Regie: Neil Barry Moss"
+
+  - title: Liederabend
+    date: 31 May 2022, München
+    image: henrike.jpg
+    details:
+      - "Leitung: Gerold Huber"
+      - Lieder von Richard Schumann, Mahler und Grieg
+
+  - title: "Ariodante: GINEVRA (Händel)"
+    date: |-
+      21 – 23 April 2022
+      Theaterakademie August Everding, München
+    image: ariodante.jpg
+
+older:
+  - title: Gottesdienst Gesang & Harfe (Mozart und Schubert)
+    date: 21 November 2021, 9:30am, Kreuzkirche Schwabing, München
+    image: henrike.jpg
+    details:
+      - Henrike Legner (Sopran) and Melis Çom (Harfe)
+      - |-
+        Schubert: Nachtstück, Meeres Stille, Ave Maria (Ellen’s Gesang)
+        Mozart: Abendempfindung
+
+  - title: Konzert der Gesangsklasse von Christiane Iven und Sabine Lahm
+    date: |-
+      24 November 2021, 6pm
+      Kleiner Konzertsaal, Hochschule für Musik und Theater, München
+    image: hmt.jpg
+    details:
+      - Viktoria Matt (Sopran), Verena Kronbichler (Mezzosopran), Maria van Hoof (Sopran), Laura Hemingway (Sopran), Henrike Legner (Sopran), Elmar Hauser (Countertenor), Heidi Baumgartner (Sopran), Laura Mayer (Mezzosopran), Julia Duscher (Sopran), Katja Maderer (Sopran), Elisabeth Freyhoff (Sopran)
+
+  - title: "Wiener Operettensoirée: Spiel ein Lied, das weint und lacht…"
+    date: 3 – 9 November 2021, Gartensaal Prinzregententheater, München
+    image: prinzregent.jpg
+    details:
+      - Theaterakademie August Everding
+      - "Szenische Einrichtung: Balázs Kovalik"
+      - "Choreographie: Ramses Sigl"
+    link: https://www.theaterakademie.de/theater-erleben/stueckinfo/spiel-ein-lied-das-weint-und-lacht
+
+  - title: Missa Brevis in D Major (Mozart)
+    date: 4 April 2021, Propsteikirche St. Peter, Recklinghausen
+    image: henrike.jpg
+    details:
+      - With musicians from the WDR Funkhausorchester
+
+  - title: Festival Internazionale Bartolomeo Cristofori
+    date: 12 September 2020, Palazzo Zuckermann, Padova
+    image: festival.jpg
+    details:
+      - Lieder Recital Beethoven and more
+
+  - title: Udo Reinemann International Masterclass
+    date: 30 November – 3 December 2019, La Monnaie, Brussels
+    image: brussels.jpg
+    details:
+      - With Valérie Guillorit and Malcolm Martineau
+      - "Repertoire: Debussy and Poulenc"
+
+  - title: Udo Reinemann International Masterclass
+    date: 7 – 10 November 2019, La Monnaie, Brussels
+    image: brussels.jpg
+    details:
+      - With Christianne Stotijn and Urszula Kryger
+      - "Repertoire: Moniuszko and Szymanowski"
+
+  - title: Eppaner Liedsommer
+    date: 16 – 22 September 2019
+    image: eppan2.jpg
+    details:
+      - Meisterkurs with KS Brigitte Fassbaender
+
+  - title: Schubertiade Schwarzenberg
+    date: 26 – 30 August 2019
+    image: schubertiade.jpg
+    details:
+      - Meisterkurs with Edith Mathis
+
+  - title: Graduation Recital
+    date: |-
+      2 July 2019
+      Auditorium, Conservatorio Pollini, Padova
+    image: padova.jpg
+
+  - title: Concerto di Primavera
+    date: 7 April 2019, Chiesa di Santa Caterina, Padova
+    image: padova.jpg
+    details:
+      - Selection of arias and Lieder, piano 4 hands
+      - With Sofia Andreoli (Piano)
+
+  - title: Sommerakademie Klangakzente Kloster Ettal
+    date: 26 August – 1 September 2018
+    image: ettal.jpg
+    details:
+      - Meisterkurs mit KS Prof. Christiane Iven
+
+  - title: Scuola di Belcanto
+    date: 5–25 August 2018, Urbania
+    image: belcanto.jpg
+    details:
+      - With Matthew Rose, Joan Patenaude-Yarnell, David Syrus, Louisa Muller, Eric Mealer and Giulio Zappa
+
+  - title: Eppaner Lied Sommer
+    date: 25 June – 2 July 2018, St. Michael, Eppan
+    image: eppan.jpg
+    details:
+      - Meisterkurs Oper & Lied with KS Angelika Kirchschlager
+
+  - title: "Orfeo e Euridice: CHORUS QUARTET (Gluck)"
+    date: 1 March – 8 March 2018, Firenze, Reschio, Monaco, Milan
+    image: orpheus.jpg
+    details:
+      - New Generation Festival
+      - "Director: Edoardo Zucchetti"
+      - "Conductor: Maximilian Fane"
+
+  - title: Concerto Orchestra Camerata Accademica
+    date: 12 Decemer 2017, Chiesa dei Servi, Padova
+    image: telemann.jpg
+    details:
+      - |-
+        Christmas Oratorio (Bach)
+        Magnificat (Telemann)
+         Mottetto a tre voci, sue violini (H. Schutz)
+        Cantana BWV 35 and 191 (Bach)
+      - Paolo Faldi (Conductor), Henrike Legner (Soprano), Virginia Aghito (Contralto), Peter Gus (Tenor), Alberto Spadarotto and Nicola Rampazzo (Bass)
+
+  - title: Choral Works by Praetorius
+    date: 15 October 2017
+    image: henrike-old.jpg
+    details:
+      - |-
+        Bach Ensemble Niederrhein
+        Conductor: Uwe Schulz
+
+  # - title: Day in the Life of Trinity Laban
+  #   date: 15 September 2017
+  #   image: trinity.jpg
+  #   details:
+  #     - |-
+  #       Scene from Le Nozze di Figaro (SUSANNA)
+  #       Director: Jennifer Hamilton
+
+  # - title: La Lingua del Canto, Novafeltria
+  #   date: 23–30 August 2017
+  #   image: novafeltria.jpg
+  #   details:
+  #     - With Maestro Ubaldo Fabbri and Linda Hirst
+
+  - title: Scuola di Belcanto
+    date: 15–29 July 2017, Urbania
+    image: belcanto.jpg
+    details:
+      - With Matthew Rose, Joan Patenaude-Yarnell, David Syrus, Louisa Muller, Eric Mealer and Dario Maughelli
+
+  - title: "L’Incoronazione di Poppea: DRUSILLA (Monteverdi)"
+    date: 5, 6, 7 and 8 July 2017, Blackheath Halls
+    image: poppea.jpg
+    details:
+      - |-
+        Trinity Laban Opera
+        Conductor: Nicholas Kraemer
+        Director: Harry Fehr
+
+  - title: Burgate Singers Spring Concert
+    date: 13 May 2017, 7.30pm, Eye Town Hall
+    image: eye.jpg
+    details:
+      - Nelson Mass (Josef Haydn)
+      - Stabat Mater (Karol Szymanowski)
+      - Alain Judd (Conductor), Henrike Legner (Soprano), Joanna Gable (Mezzo), Benjie del Rosario (Tenor), Alistair Bamford (Bass), Burgate Singers and Sinfonia
+
+  - title: "St John Passion: SOLO SOPRANO (Bach)"
+    date: 22 April 2017, Shrewsbury Abbey
+    image: shrewsbury.jpg
+    details:
+      - "Conductor: John Moore"
+      - Shrewsbury School Community Choir
+
+  - title: Burgate Singers Christmas Concert
+    date: 3 December 2016, Eye Town Hall
+    image: eye.jpg
+    details:
+      - Gloria (Poulenc)
+      - Exsultate jubilate (Mozart)
+      - Vesperae solennes (Mozart)
+      - "Conductor: Alain Judd"
+      - "Solo Soprano: Henrike Legner"
+      - Burgate Singers and Sinfonia
+
+  - title: Kathleen Ferrier Bursary for Young Singers – Finalist
+    date: 30 October 2016, Blackburn
+    image: henrike-old.jpg
+    details:
+      - "Accompanist: Ashley Beauchamp"
+
+  - title: Lunchtime Recital
+    date: 16 Ocotber 2016, Old Royal Naval Chapel, London
+    image: trinity.jpg
+    details:
+      - Selection of arias and solo piano
+
+  - title: Carmina Burana (Orff)
+    date: 8 October 2016, Eltham Park Methodist Church
+    image: henrike-old.jpg
+    details:
+      - Eltham Choral Society
+      - "Conductor: Max Barley"
+
+  - title: Summer Concert
+    date: 26 and 27 August, Schloss Friedrichshafen, Germany
+    image: henrike-old.jpg
+    details:
+      - |-
+        Concerto for two violins (Bach)
+        Nulla in mundo pax sincera (Vivaldi)
+      - Henrike Legner (Soprano and piano/harpsichord), Amelie von Württemberg (Violin), Laura Hampe, (Violin)
+
+  # - title: MusicFest Aberystwyth Summer School
+  #   date: Summer 2016
+  #   image: henrike-old.jpg
+  #   details:
+  #     - One week summer course with tutors including Ron Morris, Gordon Stewart, Liza Hobbs, Veronica Veysey Campbell
+
+  # - title: Masterclass with Ron Morris
+  #   date: March 2016, Trinity Laban Conservatoire of Music and Dance
+  #   image: henrike-old.jpg
+
+  # - title: Lunchtime Recital
+  #   date: 7 February 2016, Old Royal Naval College Chapel, London
+  #   image: trinity.jpg
+  #   details:
+  #     - Selection of arias and duets with harp and piano as well as solo piano
+  #     - "Harp: Bethan Pezzarini"
+  #     - "Soprano and Piano: Henrike Legner"
+  #     - "Accompanist: Max Barley"
+
+  - title: British Composer Awards
+    date: 9 December 2015, British Film Institute, Southbank, London
+    image: trinity.jpg
+    details:
+      - A Bird is Singing (Judith Bingham)
+      - Trinity Laban Chamber Choir
+      - "Solo Soprano: Henrike Legner"
+      - "Conductor: Stephen Jackson"
+
+  - title: Dartington International Summer School
+    date: Summer 2015
+    image: henrike-old.jpg
+    details:
+      - Selected for the vocal masterclass with Emma Kirkby (week 2)
+
+  - title: "Le Nozze di Figaro: SUSANNA (Mozart)"
+    date: 2 and 3 May 2015, Shrewsbury School
+    image: henrike-old.jpg
+    details:
+      - With the Shrewsbury School ensemble
+
+  - title: "Jauchzet Gott in allen Landen: SOLO SOPRANO (Bach)"
+    date: 26 February 2015, Wigmore Hall
+    image: wigmore.jpg
+    details:
+      - Shrewsbury School String Orchestra
+
+  - title: "Messiah: SOLO SOPRANO (Handel)"
+    date: 23 December 2014, Shrewsbury Abbey
+    image: shrewsbury.jpg
+    details:
+      - Shrewsbury Charity Concert Orchestra and Community Choir
+      - "Conductor: John Moore"
+      - "Soprano: Henrike Legner"
+      - "Mezzo: Alison Hudson"
+      - "Tenor: Jamie MacDougall"
+      - "Bass: Alexander Ashworth"
+
+  # - title: "Missa Longa: SOLO SOPRANO (Mozart)"
+  #   date: November 2014, Shrewsbury School
+  #   image: henrike-old.jpg
+  #   details:
+  #     - Shrewsbury School Community Choir and Shrewsbury School Orchestra
+
+  # - title: The Salomon Quartet
+  #   date: 5 October 2014, Maidment Auditorium, Shrewsbury School
+  #   image: henrike-old.jpg
+  #   details:
+  #     - |-
+  #       Up in the morning early, Scottish Airs
+  #       My mother bids me bind my hair, VI Original Canzonettas
+  #     - Salomon String Quartet
+
+  # - title: "Vesperae Solennes: SOLO SOPRANO (Mozart)"
+  #   date: November 2013, Alington Hall, Shrewsbury School
+  #   image: henrike-old.jpg
+  #   details:
+  #     - Shrewsbury School Community Choir and Shrewsbury School Orchestra
+
+  # - title: Soprano Arias from Messiah (Handel)
+  #   date: December 2011, Moers, Germany
+  #   image: henrike-old.jpg
+  #   details:
+  #     - |-
+  #       Roland Stuers, *Conductor*
+  #       Niederrheinisches Chamber Orchestra
+
+  # - title: "Bastien und Bastienne: BASTIENNE (Mozart)"
+  #   date: 2011 – 2012, Meerbusch, Germany
+  #   image: henrike-old.jpg
+
+  # - title: "Dido und Aeneas: SAILOR (Purcell)"
+  #   date: 2011, Krefeld, Germany
+  #   image: henrike-old.jpg
+  #   details:
+  #     - |-
+  #       Bach Ensemble Niederrhein
+  #       Uwe Schulze, *Conductor*
+
+  # - title: "Cinderella: CINDERELLA (Peter Maxwell Davies)"
+  #   date: 2011, Deutsche Oper am Rhein, Düsseldorf
+  #   image: henrike-old.jpg
+  #   details:
+  #     - With the children’s choir of the Deutsche Oper am Rhein
