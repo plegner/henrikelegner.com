@@ -9,9 +9,6 @@
 #   details:  List of paragraphs (optional)
 #   link:     URL for the "Mehr Informationen" / "More information" link (optional)
 #   tickets:  URL for a "Tickets" link (optional)
-#
-# Text can use *italics*, [links](https://example.com) and line breaks (with "|" blocks).
-# Events that are commented out with "#" are hidden.
 
 upcoming:
   - title: Liederabend München
@@ -126,9 +123,8 @@ upcoming:
     date: 21. Oktober 2025, 19:30, Allerheiligen Hofkirche München
     image: cd.jpg
     details:
-      - |-
-        Henrike Legner, Sopran • Gerold Huber, Klavier
-        [Tickets](https://www.muenchenticket.de/event/liederabend-von-der-liebe-zaubermacht-lieder-von-mendelsohn-britten-previn-und-poulenc-34512/?srsltid=AfmBOoqCAPhl3ENhYVhU0hZLhXBJD_IpGyPWQ5X7csRCwhaFE6hobRJd)
+      - Henrike Legner, Sopran • Gerold Huber, Klavier
+    link: https://www.muenchenticket.de/event/liederabend-von-der-liebe-zaubermacht-lieder-von-mendelsohn-britten-previn-und-poulenc-34512/?srsltid=AfmBOoqCAPhl3ENhYVhU0hZLhXBJD_IpGyPWQ5X7csRCwhaFE6hobRJd
 
   - title: Lied Festival Christian Gerhaher, Schloss Elmau
     date: 7. Oktober 2025, 11:00, Schloss Elmau
@@ -179,9 +175,8 @@ upcoming:
       Großer Konzertsaal, Hochschule für Musik und Theater, München
     image: hmt.jpg
     details:
-      - |-
-        Gretel in Hänsel und Gretel (Engelbert Humperdinck)
-        Dirigent Marcus Bosch mit dem HSO München
+      - Gretel in Hänsel und Gretel (Engelbert Humperdinck)
+      - Dirigent Marcus Bosch mit dem HSO München
     link: https://hmtm.de/veranstaltungen/neujahrskonzert-des-hso-muenchen-i/
 
 2024:
@@ -279,9 +274,7 @@ upcoming:
       - "Bühne und Kostüm: Jürgen Franz Körner"
 
   - title: ArienZeigen
-    date: |-
-      4 February 2023, 3pm
-      Gartensaal Prinzregententheater
+    date: 4 February 2023, 3pm, Gartensaal Prinzregententheater
     image: theaterakademie.jpg
 
   - title: GesangsART
@@ -625,7 +618,7 @@ older:
   #   image: henrike-old.jpg
   #   details:
   #     - |-
-  #       Roland Stuers, *Conductor*
+  #       Roland Stuers, Conductor
   #       Niederrheinisches Chamber Orchestra
 
   # - title: "Bastien und Bastienne: BASTIENNE (Mozart)"
@@ -638,7 +631,7 @@ older:
   #   details:
   #     - |-
   #       Bach Ensemble Niederrhein
-  #       Uwe Schulze, *Conductor*
+  #       Uwe Schulze, Conductor
 
   # - title: "Cinderella: CINDERELLA (Peter Maxwell Davies)"
   #   date: 2011, Deutsche Oper am Rhein, Düsseldorf

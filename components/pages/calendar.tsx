@@ -35,36 +35,14 @@ function tabLabel(key: string, lang: Lang) {
   return key;
 }
 
-/** Renders *italics*, [links](url) and line breaks. */
-function Text({ text, lang }: { text: string; lang: Lang }) {
-  const lines = text.split('\n');
-  return lines.map((line, i) => (
+/** Renders text with line breaks. */
+function Text({ text }: { text: string }) {
+  return text.split('\n').map((line, i) => (
     <Fragment key={i}>
       {i > 0 && <br />}
-      {inline(line, lang)}
+      {line}
     </Fragment>
   ));
-}
-
-function inline(text: string, lang: Lang): ReactNode[] {
-  const parts: ReactNode[] = [];
-  const regex = /\[([^\]]+)\]\(([^)]+)\)|\*([^*]+)\*/g;
-  let last = 0;
-  for (const match of text.matchAll(regex)) {
-    if (match.index > last) parts.push(text.slice(last, match.index));
-    if (match[3] !== undefined) {
-      parts.push(<em key={match.index}>{inline(match[3], lang)}</em>);
-    } else {
-      parts.push(
-        <Link key={match.index} href={match[2]} lang={lang}>
-          {match[1]}
-        </Link>,
-      );
-    }
-    last = match.index + match[0].length;
-  }
-  if (last < text.length) parts.push(text.slice(last));
-  return parts;
 }
 
 function Link({ href, lang, children }: { href: string; lang: Lang; children: ReactNode }) {
@@ -84,16 +62,16 @@ function Event({ event, lang }: { event: CalendarEvent; lang: Lang }) {
     <div className="event">
       <img src={`/images/${event.image}`} width="80" />
       <h3>
-        <Text text={event.title} lang={lang} />
+        <Text text={event.title} />
       </h3>
       {dates.map((date, i) => (
         <p className="meta" key={i}>
-          <Text text={date} lang={lang} />
+          <Text text={date} />
         </p>
       ))}
       {event.details?.map((detail, i) => (
         <p key={i}>
-          <Text text={detail} lang={lang} />
+          <Text text={detail} />
         </p>
       ))}
       {(event.link || event.tickets) && (
