@@ -16,7 +16,7 @@ The site is in German at `/` and in English at `/en/`:
 
 To add a page, add it to `pages` in `i18n.ts`, create its component in `components/pages/`, and add it to `site-page.tsx`.
 
-Calendar events are in `content/calendar.yaml` (the format is described at the top of that file).
+Calendar events are in `content/calendar.yaml` and recordings in `content/recordings.yaml` (the format is described at the top of each file).
 
 Styles are in `app/styles.scss`, and images and other static files in `public/`.
 

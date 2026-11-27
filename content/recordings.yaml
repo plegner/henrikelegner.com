@@ -1,0 +1,177 @@
+# Recordings, shown on /recordings and /en/recordings, in this order.
+#
+#   youtube:   YouTube video ID
+#   title:     Title of the piece (shown in bold)
+#   composer:  Work and/or composer (shown after the title)
+#   details:   Performers, date or venue (optional, shown in italics)
+#   start:     Start time in seconds (optional)
+#   end:       End time in seconds (optional)
+#   wide:      true to show the video a bit wider (optional)
+#
+# Recordings that are commented out with "#" are hidden.
+
+- youtube: XH7GrqyMcd4
+  title: Raste Krieger, Krieg ist aus
+  composer: Felix Mendelssohn
+  details: Henrike Legner, Gerold Huber
+
+- youtube: mXrv2xrP7AI
+  title: Schilflied aus 6 Lieder
+  composer: Felix Mendelssohn
+  details: Henrike Legner, Gerold Huber
+
+- youtube: E5WlVb-0vuQ
+  title: Gelosia, tu già rendi
+  composer: Ottone in villa, Antonio Vivaldi
+
+- youtube: sGRf4e2NS7g
+  title: Gozaba el pecho mío
+  composer: Iphigenia en Tracia, José de Nebra
+
+- youtube: JFB7KSgQ54I
+  title: Ausschnitte aus Hänsel und Gretel
+  composer: Humperdinck
+  details: Neujahrskonzert des HSO München, 17. Januar 2025, Großer Konzertsaal der HMTM, mit dem HSO München und Projektchor Hänsel und Gretel unter Leitung von Marcus Bosch
+  wide: true
+
+# - youtube: uBMFerpOPkU
+#   title: Gozaba el pecho mío
+#   composer: Iphigenia en Tracia, José de Nebra
+
+# - youtube: Xq7dnZNZqok
+#   title: Oh! Had I Jubal’s Lyre
+#   composer: Joshua, HWV 64, Georg Friedrich Händel
+
+- youtube: ZtiB11G1Vbw
+  start: 1039
+  end: 1310
+  title: Blute nur
+  composer: Matthäus-Passion, Johann Sebastian Bach
+  details: Mit dem Barockorchester des Instituts für Historische Aufführungspraxis der Hochschule für Musik und Theater München, 16. November 2025, Isarphilharmonie, Gasteig
+  wide: true
+
+# - youtube: TDL86EfejIk
+#   title: Da tempeste il legno infranto
+#   composer: Giulio Cesare, G.F. Handel
+
+# - youtube: jGxEj5NVPLM
+#   title: Perdonate, signor mio
+#   composer: Il Matrimonio segreto, Cimarosa
+
+# Older recordings ----------------------------------------------------------------
+
+# - youtube: -bPbh7Mo__I
+#   title: Una donna a quindici anni
+#   composer: (Despina, Così fan tutte), Mozart
+#   details: Live recording AVO 2024, Theaterakademie August Everding, Pianist Nathan Harris
+
+# - youtube: aaUvIMTPDpw
+#   title: Guitare
+#   composer: WD 79, Bizet
+#   details: Live recording of the final rehearsal for the Klassik Sommerfestival Ettal, August 2023
+#   # details: Henrike Legner (soprano), Hiroko Utsumi (piano)
+
+# - youtube: FpyJgWBngto
+#   title: Auf Flügeln des Gesanges
+#   composer: Mendelssohn
+#   # details: Henrike Legner (soprano), XXX (piano)
+
+# - youtube: 0zySw0TLH4Y
+#   title: Toothbrush time
+#   composer: Cabaret songs, W Bolcom
+#   # details: Henrike Legner (soprano), XXX (piano)
+
+# - youtube: GY4A4iMOMqE
+#   title: Air de la Folie
+#   composer: Rameau
+#   details: Live recording GesangsArt
+#   # details: Henrike Legner (soprano), XXX (piano)
+
+# - youtube: fFCSF3b-8ns
+#   title: Tornami a vagheggiar (Alcina)
+#   composer: George Frideric Handel
+#   details: September 2018
+
+# - youtube: xf6nC2351aE
+#   title: Chacun le sait – Marie
+#   composer: La Fille du régiment, Gaetano Donizetti
+#   details: May 2022
+
+# - youtube: oNsZNhhVikE
+#   title: Exsultate jubilate
+#   composer: Wolfgang Amadeus Mozart
+#   details: January 2021
+
+# - youtube: 2KndOvMfSiU
+#   title: Da tempeste il legno infranto (Giulio Cesare)
+#   composer: George Frideric Handel
+#   details: May 2020
+
+# - youtube: ttpq4mKg6QM
+#   title: Deh vieni non tardar (Le Nozze di Figaro, Susanna)
+#   composer: Wolfgang Amadeus Mozart
+#   details: May 2020
+
+# - youtube: i7biIWiPP2Q
+#   title: Da tempeste il legno infranto (Giulio Cesare)
+#   composer: George Frideric Handel
+#   details: May 2020
+
+# - youtube: Qvai_3qIPoQ
+#   title: O sleep, why dost thou leave me
+#   composer: George Frideric Handel
+#   details: April 2020
+
+# - youtube: 2KndOvMfSiU
+#   title: Da tempeste il legno infranto (Giulio Cesare)
+#   composer: George Frideric Handel
+#   details: May 2020
+
+# - youtube: I0xtgk6WYo0
+#   title: As when the dove laments her love (Acis and Galatea)
+#   composer: George Frideric Handel
+#   details: June 2020
+
+# - youtube: 30b4kmRu3EE
+#   title: Der Hirt auf dem Felsen
+#   composer: Franz Schubert
+#   details: May 2020
+
+# - youtube: 1SLLF6RdVVU
+#   title: Nun beut die Flur (Die Schöpfung)
+#   composer: Joseph Haydn
+#   details: June 2019
+
+# - youtube: IXYtNkSrGc4
+#   title: La Regata Veneziana
+#   composer: Gioachino Rossini
+#   details: June 2019
+
+# - youtube: RMyLtCYox50
+#   title: Da tempeste il legno infranto (Giulio Cesare) – Dance
+#   composer: George Frideric Handel
+#   details: June 2019
+
+# - youtube: t9v9qDMLp7I
+#   title: Exsultate, Jubilate
+#   composer: Wolfgang Amadeus Mozart
+#   details: |-
+#     Burgate Sinfonia, conducted by Alain Judd
+#     December 2016
+
+# - youtube: ygxF4d7vD40
+#   title: Laudate Dominum (Vesperae Solennes)
+#   composer: Wolfgang Amadeus Mozart
+#   details: |-
+#     Burgate Singers and Sinfonia, conducted by Alain Judd
+#     December 2016
+
+# - youtube: WyJ3R0CS2fc
+#   title: Nulla in Mundo Pax Sincera
+#   composer: Antonio Vivaldi
+#   details: October 2013
+
+# - youtube: CHTo5rvn3Sw
+#   title: Rondo Capriccioso, op 14
+#   composer: Felix Mendelssohn
+#   details: October 2016
