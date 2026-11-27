@@ -42,6 +42,34 @@ header {
   .nav-dropdown { display: none; }
   .nav-body { display: flex; }
 
+  .spacer { flex: 1 1 0; }
+
+  // Language Switcher
+  .lang { display: flex; justify-content: flex-end; position: relative; }
+  .lang-dropdown {
+    cursor: pointer;
+    padding: 10px 30px 10px 16px;
+    background: url('data:image/svg+xml;utf8,<svg height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z" fill="%236a4828"/></svg>') right 6px center no-repeat;
+    transition: background-color .2s;
+    &:hover, &:focus { background-color: rgba($fg, 20%); }
+  }
+  .lang-body {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 6px 0;
+    background: white;
+    box-shadow: 0 4px 12px rgba(black, 20%);
+    transition: opacity .2s, transform .2s;
+    transform-origin: top right;
+    opacity: 0;
+    transform: scale(0.5);
+    pointer-events: none;
+    a { padding: 6px 30px; white-space: nowrap; }
+    a.active { font-weight: bold; }
+  }
+  .lang:focus-within .lang-body { pointer-events: all; transform: none; opacity: 1; }
+
   @media (max-width: 940px) {
     a { padding: 10px 8px; }
   }
@@ -50,6 +78,12 @@ header {
     padding: 0;
     justify-content: space-between;
     a { padding: 10px 24px; }
+
+    .spacer:first-child { display: none; }
+    > a { margin-right: auto; }
+    .lang { flex: none; order: 1; }
+    nav { order: 2; }
+    .lang-dropdown { line-height: 30px; }
 
     .nav-dropdown {
       cursor: pointer;
