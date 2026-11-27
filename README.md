@@ -11,8 +11,10 @@ A [Next.js](https://nextjs.org) site, deployed on [Vercel](https://vercel.com).
 The site is in German at `/` and in English at `/en/`:
 
 * `components/pages/<page>.tsx` holds the content of each page, for both languages (`lang` is `'de'` or `'en'`).
-* `app/(de)/<page>/page.tsx` and `app/en/<page>/page.tsx` are the German and English routes. They only render the shared page component.
-* `components/i18n.ts` has the list of pages and their translated titles, used for the menu and page titles.
+* `components/i18n.ts` has the list of pages and their translated titles, used for the menu, page titles and routes.
+* `components/site-page.tsx` maps each page name to its component. The German and English routes in `app/(de)/[[...page]]` and `app/en/[[...page]]` both render it.
+
+To add a page, add it to `pages` in `i18n.ts`, create its component in `components/pages/`, and add it to `site-page.tsx`.
 
 Styles are in `app/styles.scss`, and images and other static files in `public/`.
 
