@@ -57,8 +57,7 @@ export default function Bio({ lang }: { lang: Lang }) {
           <div style={{ position: 'sticky', top: 90 }}>
             <img src="/images/bio.jpg" width="280" />
             <p className="caption">
-              Photo by Adrienne Meister. Please do not use this text for concert programs, and{' '}
-              <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
+              Please do not use this text for concert programs, and <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
             </p>
           </div>
         </div>
@@ -120,8 +119,7 @@ export default function Bio({ lang }: { lang: Lang }) {
           <div style={{ position: 'sticky', top: 90 }}>
             <img src="/images/bio.jpg" width="280" />
             <p className="caption">
-              Photo by Adrienne Meister. Please do not use this text for concert programs, and{' '}
-              <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
+              Please do not use this text for concert programs, and <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
             </p>
           </div>
         </div>

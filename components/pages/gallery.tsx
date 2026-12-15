@@ -19,6 +19,18 @@ export default function Gallery({ lang }: { lang: Lang }) {
       <div className="tab active" id="allgemein">
         <div className="row">
           <div>
+            <img src="/gallery2/henrike-2.jpg" width="408" />
+          </div>
+          <div>
+            <img src="/gallery2/henrike-6.jpg" width="408" />
+          </div>
+          <div>
+            <img src="/gallery2/henrike-7.jpg" width="408" />
+          </div>
+          <div>
+            <img src="/gallery2/henrike-8.jpg" width="408" />
+          </div>
+          <div>
             <img src="/gallery1/cd-1.jpg" width="408" />
           </div>
           <div>
@@ -29,15 +41,6 @@ export default function Gallery({ lang }: { lang: Lang }) {
           </div>
           <div>
             <img src="/gallery1/ascona.jpg" width="408" />
-          </div>
-          <div>
-            <img src="/gallery1/shoot-1.jpg" width="408" />
-          </div>
-          <div>
-            <img src="/gallery1/shoot-2.jpg" width="408" />
-          </div>
-          <div>
-            <img src="/gallery1/shoot-3.jpg" width="408" />
           </div>
         </div>
       </div>

@@ -7,8 +7,6 @@
 #   start:     Start time in seconds (optional)
 #   end:       End time in seconds (optional)
 #   wide:      true to show the video a bit wider (optional)
-#
-# Recordings that are commented out with "#" are hidden.
 
 - youtube: XH7GrqyMcd4
   title: Raste Krieger, Krieg ist aus
@@ -57,8 +55,6 @@
 # - youtube: jGxEj5NVPLM
 #   title: Perdonate, signor mio
 #   composer: Il Matrimonio segreto, Cimarosa
-
-# Older recordings ----------------------------------------------------------------
 
 # - youtube: -bPbh7Mo__I
 #   title: Una donna a quindici anni
