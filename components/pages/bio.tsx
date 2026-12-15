@@ -29,7 +29,7 @@ export default function Bio({ lang }: { lang: Lang }) {
           <p>
             2026 sang sie „La Musica" in Monteverdis L'Orfeo bei den Landshuter Hofmusiktagen für
             Alte Musik unter Kristin von der Goltz, mit Christian Gerhaher in der Titelrolle sowie
-            die Rolle des „Hasen“ in der Kinderoper „Mondbär“ (Richard Wilds) mit der{' '}
+            die Rolle des „Hasen“ in der Kinderoper „Mondbär“ (Richard Whilds) mit der{' '}
             <strong>Bayerischen Staatsoper</strong>. Auch 2026 nahm sie an der Barock Vokal
             Akademie, Mainz mit Alessandro De Marchi teil.
           </p>
@@ -55,7 +55,7 @@ export default function Bio({ lang }: { lang: Lang }) {
         </div>
         <div>
           <div style={{ position: 'sticky', top: 90 }}>
-            <img src="/images/bio.jpg" width="280" />
+            <img src="/gallery2/henrike-5.jpg" width="280" />
             <p className="caption">
               Please do not use this text for concert programs, and <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
             </p>
@@ -91,7 +91,7 @@ export default function Bio({ lang }: { lang: Lang }) {
           <p>
             In 2026 she sang La Musica in Monteverdi's L'Orfeo at the Landshut Hofmusiktage early
             music festival under Kristin von der Goltz, with Christian Gerhaher in the title role.
-            That year she also sang the Hare in Richard Wilds' children's opera Mondbär (Moon Bear)
+            That year she also sang the Hare in Richard Whilds' children's opera Mondbär (Moon Bear)
             with the <strong>Bavarian State Opera</strong>, and took part in the Baroque Vocal
             Academy in Mainz with Alessandro De Marchi.
           </p>
@@ -117,7 +117,7 @@ export default function Bio({ lang }: { lang: Lang }) {
         </div>
         <div>
           <div style={{ position: 'sticky', top: 90 }}>
-            <img src="/images/bio.jpg" width="280" />
+            <img src="/gallery2/henrike-5.jpg" width="280" />
             <p className="caption">
               Please do not use this text for concert programs, and <a href="mailto:henrike@legner.com">get in touch</a> for a shorter biography.
             </p>
