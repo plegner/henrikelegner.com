@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { Analytics } from "@vercel/analytics/next"
 import Header from './header';
 import type { Lang } from './i18n';
 import '../app/styles.scss';
@@ -37,6 +38,7 @@ export default function RootLayout({ lang, children }: { lang: Lang; children: R
         />
       </head>
       <body>
+        <Analytics/>
         <Header lang={lang} />
         {children}
       </body>
