@@ -25,7 +25,7 @@ export default function Gallery({ lang }: { lang: Lang }) {
             <img src="/gallery2/henrike-6.jpg" width="408" />
           </div>
           <div>
-            <img src="/gallery2/henrike-7.jpg" width="408" />
+            <img src="/gallery2/henrike-9.jpg" width="408" />
           </div>
           <div>
             <img src="/gallery2/henrike-8.jpg" width="408" />
